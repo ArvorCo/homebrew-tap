@@ -9,8 +9,8 @@ class Memento < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ArvorCo/memento/releases/download/v0.4.5/memento-v0.4.5-aarch64-apple-darwin.tar.gz"
-      sha256 "263b8bbaf4b2412355a708168ceeb3cfac6e3a3c8db4353b780b4c8a8ad78914"
+      url "https://github.com/ArvorCo/memento/releases/download/v0.4.6/memento-v0.4.6-aarch64-apple-darwin.tar.gz"
+      sha256 "662617632226e67e622dde4d18f4b5e8ef1139dd82f5c43a8767c1d624cb7be0"
     else
       url "https://github.com/ArvorCo/memento/releases/download/v0.2.1/memento-v0.2.1-x86_64-apple-darwin.tar.gz"
       sha256 "8de627f1642a5801c8d735537c57e365b9110d62947ca3589f92fc40ede8f568"
