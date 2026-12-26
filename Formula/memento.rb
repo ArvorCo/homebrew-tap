@@ -9,21 +9,21 @@ class Memento < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ArvorCo/memento/releases/download/v0.4.18/memento-v0.4.18-aarch64-apple-darwin.tar.gz"
-      sha256 "fbfa0c76c20d290af3881535313ae866b0e0d3814b09ccf0e8d7081cb1956322"
+      url "https://github.com/ArvorCo/memento/releases/download/v0.4.19/memento-v0.4.19-aarch64-apple-darwin.tar.gz"
+      sha256 "371ac5fca7f08f54e791cd91dd4556820f5e2fb072f465c22a22e5aae7173d70"
     else
-      url "https://github.com/ArvorCo/memento/releases/download/v0.4.18/memento-v0.4.18-x86_64-apple-darwin.tar.gz"
-      sha256 "15e9762ab82dccf1aeef121870c295901b66dfc36a07b5d150c551614715f312"
+      url "https://github.com/ArvorCo/memento/releases/download/v0.4.19/memento-v0.4.19-x86_64-apple-darwin.tar.gz"
+      sha256 "981a24ca59df14060bc7f3faa8fdea718d6353072aafa4faff349930c0aa3060"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ArvorCo/memento/releases/download/v0.4.18/memento-v0.4.18-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1fe1657477cbdcb150829110f6dd61ccfeb071f20534888f3c5a136392ff67bf"
+      url "https://github.com/ArvorCo/memento/releases/download/v0.4.19/memento-v0.4.19-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6b55ccea233baff0092517bac496ccc6c8eb340f0548a5a3fd9641f581738234"
     else
-      url "https://github.com/ArvorCo/memento/releases/download/v0.4.18/memento-v0.4.18-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c021cb87bceeedafb6cb57a4edea28fec767d0a3374b3a2ed5f4a19379734066"
+      url "https://github.com/ArvorCo/memento/releases/download/v0.4.19/memento-v0.4.19-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1b17ad542a62433fec127e7ffcdc99b50001f099a7e67993d651d5af16b4b0d5"
     end
   end
 
